@@ -71,9 +71,9 @@ packaged installation of ‘exploratory’ as ‘exploratory_0.1.4.tgz’
 
 ## Deploy package into Exploratory
 
-1). On R, set the Exploratory library folder to .libPaths. Usually it is under `[your home directory]/R/[R version]`. For example.  
+1). On R, set the Exploratory library folder to .libPaths. Usually it is under `[your home directory]/.exploratory/R/[R version]`. For example.  
 ```r
-> .libPaths("/Users/kei/.exploratory/R/3.3")
+> .libPaths("~/.exploratory/R/3.3")
 ```
 
 2). Call `install.packages` with the package tgz file created in the build step above.  
