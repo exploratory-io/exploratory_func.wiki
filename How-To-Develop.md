@@ -1,10 +1,26 @@
-
 # Setup
-You should install the following packages
+
+## Install required R packages
+You need following packages before starting development.
+* roxygen2
 * devtools
 * testthat
 
-# Build
+```R
+> install.packages(c("roxygen2", "devtools", "testthat"))
+```
+
+## Clone repository
+```shell
+$ git clone git@github.com:exploratory-io/exploratory_func.git
+```
+
+# Development
+
+* Here is a set of great documents about R packages from Hadley Wickham http://r-pkgs.had.co.nz/ . We recommend you to read through it. Especially if you are not familiar with creating R packages (not just R scripts), the namespace chapter (http://r-pkgs.had.co.nz/namespace.html) is a must read.   
+
+
+## Build
 Set the current working dir
 ```r
 setwd("/Users/kei/Documents/gitrepos/exploratory_func")
@@ -34,7 +50,7 @@ Then, you can get tgz file in the parent directory
 If binary=FALSE, it becomes a tar.gz file
 
 
-# Test
+## Test
 In the package directory
 
 ``` r
