@@ -71,7 +71,7 @@ packaged installation of ‘exploratory’ as ‘exploratory_0.1.4.tgz’
 
 ## Deploy package into Exploratory
 
-1). On R, set the Exploratory library folder to .libPaths. Usually it is under `[your home directory]/.exploratory/R/[R version]`. For example.  
+1) Start R console and set the Exploratory Desktop's library folder (`[your home directory]/.exploratory/R/[R version]`) to '.libPaths' like below. 
 ```r
 > .libPaths("~/.exploratory/R/3.3")
 ```
@@ -86,4 +86,3 @@ Installing package into ‘/Users/kei/.exploratory/R/3.3’
 ```
 
 3). Restart Exploratory and your change will be available on Exploratory.
-
