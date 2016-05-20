@@ -1,12 +1,10 @@
-It describes how to run devtools::test against exploratory_func. 
-
-1. On R, set the current working dir to the checked out repository. For exmaple;
+1). On R, set the current working dir to the checked out repository. For example;
 
 ```r
 setwd("/Users/kei/Documents/gitrepos/exploratory_func")
 ```
 
-2. Run `devtools::test`
+2). Run `devtools::test`
 
 ``` r
 > devtools::test()
