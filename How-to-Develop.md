@@ -69,7 +69,7 @@ packaged installation of ‘exploratory’ as ‘exploratory_0.1.4.tgz’
 ```
 
 
-## Deploy package into Exploratory
+## Deploy package to Exploratory
 
 1) Start R console and set the Exploratory Desktop's library folder (`[your home directory]/.exploratory/R/[R version]`) to '.libPaths' like below. 
 ```r
