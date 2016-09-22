@@ -12,4 +12,4 @@ Test your code on Exploratory before you submit. Refer [How to Develop](How_to_D
 
 ## Submit
 
-Use Pull Request to submit your contribution. 
+Use Pull Request to submit your contribution. Make sure that you performed all the items in the 'Checklist' section in the Pull Request template.
